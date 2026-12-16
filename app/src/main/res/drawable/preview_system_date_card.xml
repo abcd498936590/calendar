@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="90dp"
+    android:viewportWidth="180"
+    android:viewportHeight="90">
+
+    <!-- Dark rounded card background -->
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M22,0 H158 A22,22 0 0 1 180,22 V68 A22,22 0 0 1 158,90 H22 A22,22 0 0 1 0,68 V22 A22,22 0 0 1 22,0 Z" />
+
+    <!-- Digit 0 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M40,25 C48,25 52,31 52,45 C52,59 48,65 40,65 C32,65 28,59 28,45 C28,31 32,25 40,25 Z" />
+
+    <!-- Digit 9 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M85,37 C85,44 80,48 74,48 C67,48 63,43 63,36.5 C63,30 67.5,25 74,25 C81,25 85,30 85,37 L85,47 C85,59 80,65 72,65 C68,65 65,63.5 63.5,61" />
+
+    <!-- Colon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,33.5 A3.5,3.5 0 1 1 94.99,33.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,50.5 A3.5,3.5 0 1 1 94.99,50.5 Z" />
+
+    <!-- Digit 4 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M124,65 L124,25 L106,52 L130,52" />
+
+    <!-- Digit 1 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M142,32 L149,25 L149,65" />
+</vector>

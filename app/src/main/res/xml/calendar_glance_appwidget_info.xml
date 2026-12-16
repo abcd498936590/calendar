@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="270dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="270dp"
+    android:minResizeHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:resizeMode="horizontal"
+    android:updatePeriodMillis="1"
+    android:initialLayout="@layout/glance_default_loading_layout"
+    android:previewLayout="@layout/calendar_glance_widget_preview"
+    android:previewImage="@drawable/preview_calendar_glance_card" />

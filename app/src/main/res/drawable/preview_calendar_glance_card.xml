@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="320"
+    android:viewportHeight="160">
+
+    <!-- Dark rounded card background -->
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M22,0 H298 A22,22 0 0 1 320,22 V138 A22,22 0 0 1 298,160 H22 A22,22 0 0 1 0,138 V22 A22,22 0 0 1 22,0 Z" />
+
+    <!-- Left white rounded card -->
+    <path
+        android:fillColor="#FFFAFA"
+        android:pathData="M24,10 H112 A14,14 0 0 1 126,24 V136 A14,14 0 0 1 112,150 H24 A14,14 0 0 1 10,136 V24 A14,14 0 0 1 24,10 Z" />
+
+    <!-- Red top header bar -->
+    <path
+        android:fillColor="#EB3715"
+        android:pathData="M24,10 H112 A14,14 0 0 1 126,24 V38 H10 V24 A14,14 0 0 1 24,10 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,21 H99 A3,3 0 0 1 102,24 A3,3 0 0 1 99,27 H37 A3,3 0 0 1 34,24 A3,3 0 0 1 37,21 Z" />
+
+    <!-- Red bottom footer bar -->
+    <path
+        android:fillColor="#EB3715"
+        android:pathData="M10,122 H126 V136 A14,14 0 0 1 112,150 H24 A14,14 0 0 1 10,136 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,133 H95 A3,3 0 0 1 98,136 A3,3 0 0 1 95,139 H41 A3,3 0 0 1 38,136 A3,3 0 0 1 41,133 Z" />
+
+    <!-- Big day number "14" -->
+    <path
+        android:strokeColor="#111111"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43,66 L51,58 L51,102" />
+    <path
+        android:strokeColor="#111111"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M88,102 L88,58 L67,87 L94,87" />
+
+    <!-- Right calendar weekday header row -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M142,23 h12 v6 h-12 z M167,23 h12 v6 h-12 z M192,23 h12 v6 h-12 z M217,23 h12 v6 h-12 z M242,23 h12 v6 h-12 z M267,23 h12 v6 h-12 z M292,23 h12 v6 h-12 z" />
+
+    <!-- Highlighted today cell (Row 3, Col 1) -->
+    <path
+        android:fillColor="#EB3715"
+        android:pathData="M164,80 H182 A3,3 0 0 1 185,83 V95 A3,3 0 0 1 182,98 H164 A3,3 0 0 1 161,95 V83 A3,3 0 0 1 164,80 Z" />
+
+    <!-- Calendar date rows (5 weeks, Dec 2026 starts Tuesday) -->
+    <!-- Week 1: cols 2..6 -->
+    <path
+        android:fillColor="#DCDCDC"
+        android:pathData="M194,44 h8 v6 h-8 z M219,44 h8 v6 h-8 z M244,44 h8 v6 h-8 z M269,44 h8 v6 h-8 z M294,44 h8 v6 h-8 z" />
+    <!-- Week 2: cols 0..6 -->
+    <path
+        android:fillColor="#DCDCDC"
+        android:pathData="M144,65 h8 v6 h-8 z M169,65 h8 v6 h-8 z M194,65 h8 v6 h-8 z M219,65 h8 v6 h-8 z M244,65 h8 v6 h-8 z M269,65 h8 v6 h-8 z M294,65 h8 v6 h-8 z" />
+    <!-- Week 3: cols 0..6 (col 1 white on red) -->
+    <path
+        android:fillColor="#DCDCDC"
+        android:pathData="M144,86 h8 v6 h-8 z M194,86 h8 v6 h-8 z M219,86 h8 v6 h-8 z M244,86 h8 v6 h-8 z M269,86 h8 v6 h-8 z M294,86 h8 v6 h-8 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M169,86 h8 v6 h-8 z" />
+    <!-- Week 4: cols 0..6 -->
+    <path
+        android:fillColor="#DCDCDC"
+        android:pathData="M144,107 h8 v6 h-8 z M169,107 h8 v6 h-8 z M194,107 h8 v6 h-8 z M219,107 h8 v6 h-8 z M244,107 h8 v6 h-8 z M269,107 h8 v6 h-8 z M294,107 h8 v6 h-8 z" />
+    <!-- Week 5: cols 0..4 -->
+    <path
+        android:fillColor="#DCDCDC"
+        android:pathData="M144,128 h8 v6 h-8 z M169,128 h8 v6 h-8 z M194,128 h8 v6 h-8 z M219,128 h8 v6 h-8 z M244,128 h8 v6 h-8 z" />
+</vector>

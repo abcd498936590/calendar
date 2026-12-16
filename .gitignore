@@ -1,0 +1,46 @@
+# Android Studio、IntelliJ 配置文件
+.idea/
+*.iml
+
+# 构建输出
+/build/
+*/build/
+.gradle/
+
+# 本地配置，不应提交仓库
+local.properties
+
+# 日志和临时文件
+*.log
+*.tmp
+
+# 生成的 APK & 编译产物
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Keystore 密钥文件
+*.jks
+*.keystore
+
+# OS 特定文件
+.DS_Store
+Thumbs.db
+
+# Android NDK 相关
+ndkBuild/
+
+# Android Studio 缓存
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/gradle.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/httpRequests/
+
+# 其他不需要纳入Git管理的文件夹或文件
+captures/
+output.json
